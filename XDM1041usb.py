@@ -21,6 +21,7 @@
 #OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 #SOFTWARE.
 #
+
 import serial
 import tkinter as tk
 import tkinter.scrolledtext as tkst
@@ -29,7 +30,7 @@ import tkinter.messagebox as tkmb
 import tkinter.font as tkFont
 from collections import namedtuple
 
-from time import sleep,localtime,strftime,perf_counter_ns
+from time import sleep,localtime,strftime, perf_counter_ns
 import math,argparse
 from datetime import datetime
 import os
